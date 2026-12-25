@@ -1,4 +1,4 @@
-# Options Studio for Minecraft
+# Bedrock Options Studio
 
 A single-page editor for Minecraft Bedrock's `options.txt`. Change settings with switches, sliders and key capture instead of editing text by hand.
 
@@ -33,4 +33,4 @@ A modern web browser. No server, build step or packages.
 The original code is under the [MIT License](LICENSE). The font (OFL 1.1) and wiki-based descriptions (CC BY-NC-SA 3.0, non-commercial) keep their own licenses. The creeper and block images depict Minecraft and are not covered by the MIT License.
 
 ## Note on Vibrant Visuals
-Force Vibrant Visuals is a separate option in the MB Loader app (third-party, on the Play Store). Options Studio works alongside MB Loader.
+Force Vibrant Visuals is a separate option in the MB Loader app (third-party, on the Play Store). Bedrock Options Studio works alongside MB Loader.
